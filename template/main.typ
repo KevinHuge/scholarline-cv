@@ -12,6 +12,7 @@
     contact("GitHub", "https://github.com", icon: "github"),
     contact("Homepage", "https://example.com", icon: "web"),
     contact("Email", "mailto:you@example.com", icon: "email"),
+    contact("+1 202-555-0142", "tel:+12025550142", icon: "phone"),
   ),
 )
 
